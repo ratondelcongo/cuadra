@@ -8,7 +8,7 @@
 | [0004](0004-move-windows-through-accessibility.md) | Move windows through the Accessibility API | Accepted |
 | [0005](0005-layouts-as-nested-splits.md) | Layouts as nested splits, drawn on screen | Accepted |
 | [0006](0006-arrow-keys-between-zones.md) | Arrow keys to move a window between zones | Accepted |
-| [0007](0007-releases-with-github-actions.md) | Validate and release with GitHub Actions | Proposed |
+| [0007](0007-releases-with-github-actions.md) | Validate and release with GitHub Actions | Accepted |
 
 ADR 0002 defines the product; the others exist to make it possible. Background: [how Moom works](../research/moom.md).
 
