@@ -35,7 +35,7 @@ done
 rm -rf "$app"
 mkdir -p "$contents/MacOS" "$contents/Resources"
 lipo -create "${binaries[@]}" -output "$contents/MacOS/Cuadra"
-cp -R Resources/*.lproj "$contents/Resources/"
+cp -R Resources/*.lproj Resources/AppIcon.icns "$contents/Resources/"
 
 languages=""
 for folder in Resources/*.lproj; do
@@ -49,6 +49,7 @@ cat > "$contents/Info.plist" <<PLIST
     <key>CFBundleIdentifier</key><string>dev.cuadra.app</string>
     <key>CFBundleName</key><string>Cuadra</string>
     <key>CFBundleExecutable</key><string>Cuadra</string>
+    <key>CFBundleIconFile</key><string>AppIcon</string>
     <key>CFBundlePackageType</key><string>APPL</string>
     <key>CFBundleDevelopmentRegion</key><string>en</string>
     <key>CFBundleLocalizations</key><array>$languages</array>

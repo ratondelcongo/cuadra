@@ -27,5 +27,6 @@ open build/Cuadra.app
 
 - **Texts** live in `Sources/Cuadra/Strings.swift`, in English. Add each one to every `Resources/<language>.lproj/Localizable.strings`; the tests fail if one is missing.
 - **New language:** add its folder in `Resources` and its code to `StringsTests`. The build picks it up by itself.
+- **Icon:** drawn by `scripts/make-icon.swift`. After changing it, run `swift scripts/make-icon.swift`.
 - **Decisions:** [docs/adr](docs/adr/README.md).
 - **Releases:** [docs/releasing.md](docs/releasing.md).
