@@ -9,6 +9,12 @@ A window manager for macOS 15 or later. Drag a window, hold a key and drop it on
 - **Keyboard.** ⌃⌥ and an arrow move the active window to the neighbouring zone.
 - **English and Spanish.** Cuadra follows the system language. To change it only for Cuadra, use System Settings > General > Language & Region > Applications.
 
+## Install
+
+Download the DMG from [Releases](https://github.com/ratondelcongo/cuadra/releases) and drag Cuadra to Applications.
+
+Releases marked as pre-release are not notarized by Apple, so macOS blocks them the first time. To allow one, try to open it and then choose *Open Anyway* in System Settings > Privacy & Security.
+
 ## Permission
 
 macOS asks for Accessibility the first time, in System Settings > Privacy & Security. If it keeps asking even though it is granted, run `tccutil reset Accessibility dev.cuadra.app` and grant it again.
@@ -30,3 +36,8 @@ open build/Cuadra.app
 - **Icon:** drawn by `scripts/make-icon.swift`. After changing it, run `swift scripts/make-icon.swift`.
 - **Decisions:** [docs/adr](docs/adr/README.md).
 - **Releases:** [docs/releasing.md](docs/releasing.md).
+- **Changes** go through pull requests, with CI passing.
+
+## License
+
+[MIT](LICENSE)
